@@ -1,0 +1,14 @@
+array = {22,66,3,22,87,99}
+target value = 87
+
+index 0 -> 22 != 87
+
+index 1 -> 66 != 87
+
+index 2 -> 3 != 87
+
+index 3 -> 22 != 87
+
+index 4 -> 87 == 87
+
+target value found at index 4 

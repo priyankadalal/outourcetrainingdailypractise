@@ -1,0 +1,6 @@
+name , marks
+ riya , 60
+ heer , 20
+ jiya , 50
+ ram , 100
+ raghav , 90

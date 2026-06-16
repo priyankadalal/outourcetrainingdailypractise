@@ -1,0 +1,6 @@
+name , marks
+ rahul , 85
+ priya , 90
+ rohan , 78
+ sneha , 92
+ amit , 65
